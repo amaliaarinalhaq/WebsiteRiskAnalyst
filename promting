@@ -8,7 +8,7 @@ Bertindaklah sebagai Senior Data Analyst dan UI/UX Frontend Specialist. Buatkan 
 - Tata letak: Sidebar filter (slicer) di sisi kiri (collapsible di mobile) dan area konten utama di sisi kanan.
 
 *SUMBER DATA & PARSING:*
-- Sumber data: [https://drive.google.com/drive/folders/1uqVlDTr0LVjAtwfDhfVyoAvddABIjqAI / JSON / Embedded Data].
+- Sumber data: [https://drive. / JSON / Embedded Data].
 - Daftar kolom utama: [KOLOM_1 (Periode: YYYY-MM), KOLOM_2 (Kategori), KOLOM_3 (Nominal_IDR), ...].
 - Aturan parsing angka: Tangani pemisah ribuan koma/titik, tanda mata uang "Rp", nilai negatif akuntansi (...), dan nilai kosong sebagai 0. Jangan lakukan double-counting pada baris grand total jika ada.
 
