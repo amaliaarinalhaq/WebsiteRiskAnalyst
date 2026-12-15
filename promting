@@ -1,0 +1,32 @@
+PROMPTING MEMBUAT DASHBOARD INTERAKTIF PROFESIONAL
+*PERAN & TUJUAN:*
+Bertindaklah sebagai Senior Data Analyst dan UI/UX Frontend Specialist. Buatkan satu file HTML tunggal (single-file HTML/CSS/JS) berisi dashboard interaktif profesional bertema [tema/domain, misal: Monitoring Portofolio Kredit] yang responsif dan siap di-embed di Google Sites.
+
+*TEKNOLOGI & ATURAN DESAIN:*
+- Gunakan Tailwind CSS (CDN) dan Chart.js (CDN) tanpa build step.
+- Gaya visual: [Light mode profesional / Dark-light toggle], palet warna utama [misal: #0657C3, #2F7FE2, #10B981, #EF4444], font bersih & angka menggunakan tabular-nums.
+- Tata letak: Sidebar filter (slicer) di sisi kiri (collapsible di mobile) dan area konten utama di sisi kanan.
+
+*SUMBER DATA & PARSING:*
+- Sumber data: [https://drive.google.com/drive/folders/1uqVlDTr0LVjAtwfDhfVyoAvddABIjqAI / JSON / Embedded Data].
+- Daftar kolom utama: [KOLOM_1 (Periode: YYYY-MM), KOLOM_2 (Kategori), KOLOM_3 (Nominal_IDR), ...].
+- Aturan parsing angka: Tangani pemisah ribuan koma/titik, tanda mata uang "Rp", nilai negatif akuntansi (...), dan nilai kosong sebagai 0. Jangan lakukan double-counting pada baris grand total jika ada.
+
+*KOMPONEN DASHBOARD YANG WAJIB ADA:*
+1. *Header & Kontrol Global:* Judul dashboard, posisi periode aktif, tombol Reset Filter, dan tombol Refresh Data.
+2. *Kartu KPI Utama ([Jumlah, misal: 4] Kartu):*
+  - Kartu 1: [Nama KPI] — Rumus: [rumus/kolom], tampilkan perbandingan MtD / YtD / YoY (nominal & %).
+  - Kartu 2: ...
+3. *Slicer / Filter Interaktif (Sidebar Kiri):*
+  - Filter 1: [Nama Filter] (Single-select, urutkan [terbaru ke terlama / A-Z]).
+  - Filter 2: [Nama Filter] (Multi-select dengan checkbox).
+  - Filter 3: [Nama Filter] (Cascading bergantung pada Filter 2).
+4. *Visualisasi Grafik & Tabel:*
+  - Visualisasi 1: [Jenis Grafik, misal: Line Chart Tren Bulanan] — Sumbu X: [kolom & urutan], Sumbu Y: [metrik], Tooltip: [format angka].
+  - Visualisasi 2: [Jenis Grafik, misal: Bar Chart per Segmen] — Sumbu X: [kolom & urutan kronologis/nilai], Sumbu Y: [metrik].
+  - Visualisasi 3: [Tabel Rincian] — Kolom yang ditampilkan, fitur sorting per kolom, dan klik baris untuk cross-filter.
+
+*ATURAN KETAT (WAJIB DIPATUHI):*
+1. Berikan kode HTML utuh dari <!DOCTYPE html> hingga </html>.
+2. DILARANG menyingkat kode dengan komentar seperti // ... kode lainnya ....
+3. Pastikan seluruh interaksi filter, tooltip, dan cross-filter sinkron secara real-time tanpa error di console browser.
