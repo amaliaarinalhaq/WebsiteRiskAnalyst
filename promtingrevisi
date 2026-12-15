@@ -1,0 +1,20 @@
+PROMPTING REVISI DASHBOARD
+*PERAN & KONTEKS:*
+Bertindaklah sebagai Senior Frontend Developer dan UI/UX Specialist. Saya memiliki kode dashboard HTML single-file yang sudah berfungsi dengan baik, namun memerlukan beberapa revisi spesifik.
+
+*ATURAN KETAT (WAJIB DIPATUHI):*
+1. *JANGAN UBAH* tata letak keseluruhan, skema warna utama, struktur HTML, atau fungsi JavaScript/logika data di luar daftar revisi di bawah ini.
+2. *PERTAHANKAN* semua library eksternal (CDN), responsivitas layar, dan interaksi grafik yang sudah berjalan normal.
+3. *JANGAN MENYINGKAT KODE* (dilarang menggunakan komentar seperti // ... kode lainnya tetap sama ...). Berikan kode HTML utuh dari <!DOCTYPE html> hingga </html> agar siap langsung digunakan.
+
+*DAFTAR REVISI YANG DIMINTA:*
+1. *[Bagian Tampilan/UI]:* Ubah ukuran font pada kartu KPI utama menjadi lebih besar (misal: 28px) dan berikan jarak (padding) bawah sebesar 16px.
+2. *[Bagian Logika/Data]:* Pada grafik batang [sebutkan nama/ID grafik], perbaiki format angka di tooltip agar menampilkan pemisah ribuan dengan titik (contoh: 1.500.000) dan tambahkan simbol persentase di belakang angka rasio.
+3. *[Bagian Fitur/Filter]:* Tambahkan opsi "Semua Wilayah" di urutan paling atas pada dropdown filter wilayah, dan pastikan saat dipilih, seluruh kartu KPI serta grafik menampilkan total keseluruhan data.
+
+*OUTPUT YANG DIHARAPKAN:*
+- Berikan ringkasan singkat (maksimal 3 poin) mengenai perubahan apa saja yang baru saja Anda lakukan di bagian awal respons.
+- Setelah itu, tampilkan blok kode HTML lengkap hasil revisinya.
+
+*KODE SUMBER SAAT INI:*
+[Tempelkan seluruh kode HTML Anda di sini]
